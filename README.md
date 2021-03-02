@@ -1,3 +1,9 @@
+# 最新方法
+参考此项目 https://github.com/521xueweihan/GitHub520#22-%E8%87%AA%E5%8A%A8%E6%96%B9%E5%BC%8F
+
+---
+> 以下方法不保证有效，仅供参考
+
 ## 使用方法
 
 参见博客文章[github代码clone加速](http://nullpointer.pw/github%E4%BB%A3%E7%A0%81clone%E5%8A%A0%E9%80%9F.html)
